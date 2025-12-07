@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">GitPhone</string>
+    <string name="menu_1">Favorite</string>
+    <string name="menu_2">DarkMode</string>
+    <string name="searchbar_hint">Cari akun</string>
+    <string name="account">Akun</string>
+    <string name="username">Username</string>
+    <string name="nama">name</string>
+    <string name="jumlah_followers">23</string>
+    <string name="jumlah_following">23</string>
+    <string name="followers">Followers</string>
+    <string name="following">Following</string>
+    <string name="tab_text_1">Followers</string>
+    <string name="tab_text_2">Following</string>
+    <string name="mode_gelap">dark mode</string>
+</resources>
