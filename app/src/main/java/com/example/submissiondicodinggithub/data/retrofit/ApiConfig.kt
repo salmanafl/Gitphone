@@ -1,5 +1,6 @@
 package com.example.submissiondicodinggithub.data.retrofit
 
+import com.example.submissiondicodinggithub.BuildConfig
 import okhttp3.Interceptor
 import okhttp3.OkHttpClient
 import retrofit2.Retrofit
@@ -11,7 +12,7 @@ class ApiConfig {
             val authInterceptor = Interceptor { chain ->
                 val req = chain.request()
                 val requestHeader = req.newBuilder()
-                    .addHeader("Authorization", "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")
+                    .addHeader("Authorization", "token ${BuildConfig.GITHUB_TOKEN}")
                     .build()
                 chain.proceed(requestHeader)
             }

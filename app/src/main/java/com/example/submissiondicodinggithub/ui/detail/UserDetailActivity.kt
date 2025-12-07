@@ -39,6 +39,7 @@ class UserDetailActivity : AppCompatActivity() {
     private lateinit var userModel: UserUpdateViewModel
     private var isFavorite: Boolean = false
     private var avatarUrl: String? = null
+    private var id: Int? = null
     private var username: String = "username"
 
     companion object{

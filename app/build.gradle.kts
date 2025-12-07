@@ -15,7 +15,11 @@ android {
         targetSdk = 34
         versionCode = 1
         versionName = "1.0"
-
+        buildConfigField(
+            "String",
+            "GITHUB_TOKEN",
+            "\"${project.findProperty("GITHUB_TOKEN")}\""
+        )
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
